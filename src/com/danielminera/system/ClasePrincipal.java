@@ -1,9 +1,9 @@
-package com.rudymayorga.system;
+package com.danielminera.system;
 
 import javafx.application.Application;
 import javafx.stage.Stage;
-import com.rudymayorga.system.utils.SceneManager;
-import com.rudymayorga.system.utils.ViewFactory;
+import com.danielminera.system.utils.SceneManager;
+import com.danielminera.system.utils.ViewFactory;
 
 public class ClasePrincipal extends Application {
 

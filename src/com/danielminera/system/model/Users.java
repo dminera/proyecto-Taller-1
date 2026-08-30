@@ -1,4 +1,4 @@
-package com.rudymayorga.system.model;
+package com.danielminera.system.model;
 
 public class Users {
     private String name;

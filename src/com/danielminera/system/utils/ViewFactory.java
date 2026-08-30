@@ -1,6 +1,6 @@
-package com.rudymayorga.system.utils;
+package com.danielminera.system.utils;
 
-import com.rudymayorga.system.ClasePrincipal;
+import com.danielminera.system.ClasePrincipal;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.net.URL;
@@ -10,7 +10,7 @@ import javafx.scene.Scene;
  
 public class ViewFactory {
 
-    private final String PATH_VIEWS = "/com/rudymayorga/system/view/";
+    private final String PATH_VIEWS = "/com/danielminera/system/view/";
 
     public Scene loadFileFXML(String nameFile, int width, int height) {
         String pathOfFile = PATH_VIEWS + nameFile;
@@ -38,6 +38,15 @@ public class ViewFactory {
                     scene = loadFileFXML("RegistroView.fxml", 350, 400);
                 
                 }
+                case "dashboard" -> {
+            SceneManager.getInstanciaSceneManager().getStagePrincipal()
+            .setTitle("Dashboard");
+            SceneManager.getInstanciaSceneManager().getStagePrincipal()
+            .setResizable(true);
+
+            scene = loadFileFXML("DashboardView.xml", 800, 500);
+}
+                
                 default -> scene = loadFileFXML("LoginView.fxml", 0, 0);
                 
             }
@@ -57,4 +66,8 @@ public class ViewFactory {
     public void viewLogin() {
         loadScene("login");
     }
+    public void viewDashboard() {
+    loadScene("dashboard");
+}
+    
 }
